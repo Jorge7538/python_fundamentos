@@ -1,0 +1,23 @@
+contenido de python para desarrollo web 
+1. variable
+2. operadores matematicos
+3. operadores de booleanos
+4. operadores de comparacion
+5. operadores logicos
+6. estructuras de datos 
+    -cadenas
+    -numeros
+    -lista
+    -tuplas
+    -diccionario
+7. estructura de control 
+    -condicionales
+        -simples
+        -compuestos
+        -anidaos
+        -encadenados
+    - cicles finitos 
+    -funciones
+8.fundamentos de promacion orientada a objetos
+    -clases
+    -objetos
